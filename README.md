@@ -1,5 +1,3 @@
-/*STANESCU Delia-Georgiana*/
-
 Am inceput prin a crea un DIE care sa mi verifice daca deschiderile de fisiere/
 alocarile de memorie au fost ok sau nu (ca sa nu trebuiasca sa verific manual
 la fiecare fisier/alocare). 
